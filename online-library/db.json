@@ -1,0 +1,77 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classic",
+      "description": "A story about wealth, love and the American Dream.",
+      "cover": "https://placehold.co/300x450?text=The+Great+Gatsby"
+    },
+    {
+      "id": "2",
+      "title": "1984",
+      "author": "George Orwell",
+      "category": "Fiction",
+      "description": "A dystopian novel about surveillance, control and freedom.",
+      "cover": "https://placehold.co/300x450?text=1984"
+    },
+    {
+      "id": "3",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "category": "Romance",
+      "description": "A classic novel about love, marriage and social expectations.",
+      "cover": "https://placehold.co/300x450?text=Pride+and+Prejudice"
+    },
+    {
+      "id": "4",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Classic",
+      "description": "A novel about justice, morality and childhood.",
+      "cover": "https://placehold.co/300x450?text=To+Kill+a+Mockingbird"
+    },
+    {
+      "id": "5",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "category": "Fantasy",
+      "description": "A fantasy adventure about a hobbit and his journey.",
+      "cover": "https://placehold.co/300x450?text=The+Hobbit"
+    },
+    {
+      "id": "6",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Adventure",
+      "description": "A story about dreams, destiny and finding your purpose.",
+      "cover": "https://placehold.co/300x450?text=The+Alchemist"
+    },
+    {
+      "title": "Clean Code",
+      "author": "Robert C.Martin",
+      "category": "Programming",
+      "description": "A book about writing clean and maintainable code.",
+      "cover": "https://placehold.co/300x450?text=Clean+Code",
+      "id": "BXRvnb8S5m4"
+    }
+  ],
+  "users": [
+    {
+      "name": "Dino",
+      "email": "test@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "i0VDJI80cWE"
+    },
+    {
+      "name": "Admin",
+      "email": "admin@library.com",
+      "password": "admin123",
+      "role": "admin",
+      "id": "2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
